@@ -1,0 +1,24 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.env
+.DS_Store
+.vscode/
+
+# Logs
+logs
+*.log
+pids
+*.pid
+*.seed
+
+# Build
+dist/
+build/
+
+# OS
+Thumbs.db
